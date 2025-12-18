@@ -48,7 +48,7 @@
             <span>📘</span>
             <span class="social-tooltip">Facebook</span>
         </a>
-    </div> -->
+    </div>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
@@ -76,7 +76,10 @@
                 <h3 style="color: #1a1a2e; margin-bottom: 1.5rem;">Education</h3>
                 <div class="education-item">
                     <h4>B.Sc in Computer Science & Engineering</h4>
-                    <p style="color: #667eea; font-weight: 600;">Northern University of Business and Technology</p>
+                    <p style="color: #667eea; font-weight: 600;">
+                        <img src="NUBTTK.png" alt="" srcset="" style="width: 200px; float: right;"> 
+                         <a href="https://nubtkhulna.ac.bd/" style="text-decoration: none;">Northern University of Technology and Business Khulna</a>
+                    </p>
                 </div>
                 <div class="education-item">
                     <h4>Diploma in Computer Science & Engineering</h4>
@@ -84,11 +87,16 @@
                 </div>
                 <div class="education-item">
                     <h4>Higher Secondary School Certificate</h4>
-                    <p style="color: #667eea; font-weight: 600;">Dr. Abdur Razzak Municipal Collage, Jashore</p>
+                    <p style="color: #667eea; font-weight: 600;">
+                        <img src="darmc.jpg" alt=""  srcset=""style="width: 60px; float: right;">
+                        <a href="https://darmc.edu.bd/" style="text-decoration: none;">Dr. Abdur Razzak Municipal Collage, Jashore</a>
+                    </p>
                 </div>
                 <div class="education-item">
                     <h4>Secondary School Certificate</h4>
-                    <p style="color: #667eea; font-weight: 600;">Municipal Preparatory Secondary School, Jashore</p>
+                    <p style="color: #667eea; font-weight: 600;">
+                        <img src="mps.jpg" alt="" style="width: 60px; float: right;">
+                        <a href="https://municipalpreparatorysecondaryschool.jessoreboard.gov.bd/" style="text-decoration: none;">Municipal Preparatory Secondary School, Jashore</p>
                 </div>
             </div>
         </div>
@@ -127,7 +135,7 @@
             </div>
             <div class="skill-category">
                 <h3>💻 IT Support</h3>
-                <span class="skill-tag">Hardware Fixing</span>
+                <span class="skill-tag">Hardware Troubleshooting</span>
                 <span class="skill-tag">Network Troubleshooting</span>
             </div>
         </div>
@@ -139,7 +147,10 @@
         <div class="fade-in">
             <div class="experience-item">
                 <h3>L1 System Engineer</h3>
-                <p class="company">Sheba Fintech Limited</p>
+                <p class="company">
+                    <a href="https://sheba-platform.xyz/" target="_blank" rel="noopener noreferrer"></a>
+                    Sheba Fintech Limited
+                </p>
                 <ul>
                     <li>Designed, built, and maintained scalable cloud infrastructure using <b>AWS</b> services</li>
                     <li>Deployed and managed containerized applications using Docker for reliable service delivery</li>
@@ -167,28 +178,19 @@
             </div>
         </div>
     </section>
-<section id="experience">
-        <h2>Education Qulification</h2>
-        <div class="fade-in">
-            <div class="experience-item">
-                <h3>B.Sc Computer Science and Engineering</h3>
-                <p class="company">Northern University of Technology and Business Khulna</p>
-            </div>
-            <div class="experience-item">
-                <h3>Diploma In Computer Science and Engineering</h3>
-                <p class="company">Muslim Aid Institute Of Technology,Jashore</p>
-            </div>
-            <div class="experience-item">
-                <h3>Higher Secondary School Certificate</h3>
-                <p class="company">Dr.Abdur Razzak Municipal Collage,Jashore</p>
-            </div>
-        </div>
-    </section>
-    <!-- Contact Section -->
+<!-- Contact Section -->
     <section id="contact">
         <h2>Get In Touch</h2>
         <p style="font-size: 1.2rem; margin-bottom: 2rem; color: #a5b4fc;">Let's connect and discuss opportunities</p>
         <div class="contact-info fade-in">
+            <div class="form">
+                <form action="" method="post">
+                    <input type="text" name="name" placeholder="Your Name" required> <br>
+                    <input type="email" name="email" placeholder="Your Email" required> <br>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea> <br>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
             <div class="contact-item">
                 <span>📧</span>
                 <a href="mailto:asifulislamshamrat@gmail.com">Email</a>
@@ -201,21 +203,25 @@
                 <span>🐙</span>
                 <a href="https://github.com/MdAsifulIslam" target="_blank">GitHub</a>
             </div>
+            <div class="contact-item">
+                <span><img src="cvicon.png" alt="" srcset="" width="30px"></span>
+                <a href="cv.html" target="_blank">CV</a>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2024 Asiful Islam. All rights reserved.</p>
+        <p>&copy; 2025 Asiful Islam. All rights reserved.</p>
     </footer>
 
     <script>
         // Hamburger menu toggle
-        const hamburger = document.getElementById('hamburger');
-        const navMenu = document.getElementById('navMenu');
+        //const hamburger = document.getElementById('hamburger');
+       // const navMenu = document.getElementById('navMenu');
 
         hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
+            //hamburger.classList.toggle('active');
             navMenu.classList.toggle('active');
         });
 

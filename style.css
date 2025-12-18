@@ -425,6 +425,30 @@ nav a:hover {
         .contact-item a:hover {
             color: #fff;
         }
+        .form {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        .form input, .form textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        .form textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        .form-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.4);
+        }
 
         /* Footer */
         footer {
@@ -452,6 +476,9 @@ nav a:hover {
             .contact-info {
                 flex-direction: column;
                 gap: 1.5rem;
+            }
+            .nav-container{
+                flex-direction: column;
             }
         }
 
@@ -495,7 +522,7 @@ nav a:hover {
 
     /* NEW: Mobile menu styling */
     nav ul {
-        position: absolute;
+        position: relative;
         top: 100%;
         left: 0;
         right: 0;
@@ -510,6 +537,7 @@ nav a:hover {
 
     nav ul.active {
         max-height: 400px;
+        display: flex;
     }
 
     nav ul li {
@@ -523,7 +551,7 @@ nav a:hover {
     }
 
     nav a {
-        display: block;
+        display: flex;
         padding: 0.75rem 1rem;
     }
 
@@ -563,7 +591,12 @@ nav a:hover {
     .experience-item {
         padding: 1.5rem;
     }
-    .navMenu{
-        display: none;
+    /* .nav-container{
+        display: ;
+    } */
+    .nav-container .hamburger{
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
     }
 }
